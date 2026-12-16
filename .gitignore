@@ -1,0 +1,17 @@
+# The dataset must never be committed or uploaded
+data/
+*.csv
+*.zip
+# Large derived files (they can be rebuilt by running the notebooks)
+artifacts/*.npy
+artifacts/*.pkl
+artifacts/*.pt
+artifacts/*.joblib
+artifacts/preds.npz
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.aux
+*.log
+*.out
